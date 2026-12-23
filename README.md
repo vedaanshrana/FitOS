@@ -2,7 +2,7 @@
 
 > Open-source, full-stack body-recomposition, nutrition, auto-shifting workout split, and body-measurement tracker built with React, TypeScript, Express, and Supabase.
 
-**Live Demo:** [FitOS Live Demo](https://fitos-gilt.vercel.app/) _(replace with your deployed Vercel URL)_  
+**Live Demo:** [FitOS Live Demo](https://fitos-two-ruby.vercel.app/) _(replace with your deployed Vercel URL)_  
 **Demo Account:** `demo@fitos.app` — **no password required** (or click **Continue with Demo** on the sign-in screen).  
 In Demo Mode, the exercise and food libraries are read-only from Supabase (with bundled fallbacks), and all logs, splits, goals, and measurements live in your browser's `sessionStorage` for the current session only. Signing out or closing the session resets the demo to a fresh start.
 
