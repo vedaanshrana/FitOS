@@ -1,0 +1,13 @@
+{
+  "name": "gym-app-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal body-recomposition and fitness tracker monorepo",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck"
+  }
+}

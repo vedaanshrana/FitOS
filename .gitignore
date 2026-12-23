@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build & cache outputs
+dist/
+dev-dist/
+.vite/
+.vercel/
+*.tsbuildinfo
+
+# Environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+
+# Local skills & personal notes
+Skills/
+six_month_fitness_transformation_plan.md
+
+# Logs & OS
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
